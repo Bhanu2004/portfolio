@@ -1,0 +1,166 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e1b4b);
+  color: #e2e8f0; /* light gray for text */
+}
+
+h1, h2, h3 {
+  color: #38bdf8; /* cyan accent for headings */
+}
+
+a {
+  color: #a5b4fc; /* soft purple links */
+  text-decoration: none;
+}
+a:hover {
+  color: #f9fafb;
+}
+
+/* Navbar */
+.navbar {
+  background: #0f172a;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+}
+.logo {
+  color: #38bdf8;
+  font-size: 1.5rem;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+.nav-links a {
+  color: #e2e8f0;
+  font-weight: 500;
+}
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* Sections */
+.section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+.section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+/* Cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.6);
+}
+
+/* About Me */
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+.profile-photo {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #38bdf8;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+.about-text {
+  flex: 1;
+  text-align: left;
+  min-width: 280px;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 16px;
+  margin-right: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.linkedin {
+  background: #0a66c2;
+  color: #fff;
+}
+.github {
+  background: #24292f;
+  color: #fff;
+}
+.email {
+  background: #38bdf8;
+  color: #0f172a;
+}
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* Footer */
+.footer {
+  background: #0f172a;
+  text-align: center;
+  padding: 20px;
+  color: #94a3b8;
+  margin-top: 40px;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  margin-right: 12px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+  color: #e2e8f0;
+  transition: all 0.3s;
+}
+.icon-btn:hover {
+  background: #38bdf8;
+  color: #0f172a;
+  transform: scale(1.1);
+}
+.icon-btn.linkedin:hover {
+  background: #0a66c2;
+  color: #fff;
+}
+.icon-btn.github:hover {
+  background: #24292f;
+  color: #fff;
+}
+.icon-btn.email:hover {
+  background: #e11d48;
+  color: #fff;
+}
